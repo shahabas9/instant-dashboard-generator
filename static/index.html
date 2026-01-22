@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Instant Dashboard</title>
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+<h2 style="color: rgb(244, 239, 239); font-size: 34px; font-weight: bold; text-align: center;">Instant Dashboard Generator</h2>
+
+<textarea id="jsonInput" placeholder="Paste JSON data here"></textarea>
+
+<input
+  id="userPrompt"
+  placeholder="Describe how the dashboard should look"
+/>
+
+<button onclick="generateDashboard()">Generate</button>
+
+<iframe id="preview"></iframe>
+
+<script src="static/script.js"></script>
+</body>
+</html>
